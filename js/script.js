@@ -85,6 +85,17 @@ document.addEventListener("DOMContentLoaded", function () {
   const menu = document.getElementById("main-menu");
   const header = document.querySelector("header");
 
+  // for the current page replace
+  const currentPage = window.location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll("nav a").forEach((link) => {
+    const linkPage = link.getAttribute("href").split("/").pop();
+    if (linkPage === currentPage) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+
   if (navToggle && menu) {
     navToggle.addEventListener("click", function () {
       const isOpen = menu.classList.toggle("open");
