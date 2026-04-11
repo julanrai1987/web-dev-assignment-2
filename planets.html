@@ -1,198 +1,285 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Big Planetarium | Planets</title>
-  <link rel="stylesheet" href="css/style.css" />
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Big Planetarium | Planets</title>
+    <link rel="stylesheet" href="css/style.css" />
 
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/images/favicon/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/images/favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/images/favicon/favicon-16x16.png"
+    />
+    <link rel="manifest" href="/images/favicon/site.webmanifest" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header>
-    <div class="container">
-      <h1><span class="icon">🌌</span> Big Planetarium</h1>
-      <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="planets.html" aria-current="page">Planets</a></li>
-          <li><a href="mars.html">Mars</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <header>
+      <div class="container header-flex">
+        <a href="index.html" class="logo" aria-label="Big Planetarium home">
+          <img src="/images/logo/logo.png" alt="Big Planetarium logo" />
+          <span class="logo-text">Big Planetarium</span>
+        </a>
 
-  <main id="main-content">
-
-    <section class="page-hero">
-      <div class="container">
-        <div class="page-hero-inner">
-          <p class="eyebrow">Solar System Guide</p>
-          <h2>Explore the Planets</h2>
-          <p>
-            Our solar system contains eight amazing planets. Each is unique in size,
-            temperature, appearance, and distance from the Sun.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="planets-overview">
-      <div class="container">
-        <div class="section-header">
-          <h3 class="section-title">All Eight Planets</h3>
-          <span class="section-count">8 planets</span>
-        </div>
-        <p>From rocky inner planets to giant gas worlds — select a card to learn more.</p>
-
-        <div class="planet-grid">
-          <article class="planet-card">
-            <img src="images/mercury.jpg" alt="Mercury, the smallest planet, showing its cratered grey surface" />
-            <div class="planet-card-body">
-              <h4>Mercury</h4>
-              <p>The smallest planet and the closest to the Sun.</p>
-            </div>
-          </article>
-
-          <article class="planet-card">
-            <img src="images/venus.jpg" alt="Venus with its glowing orange rocky surface" />
-            <div class="planet-card-body">
-              <h4>Venus</h4>
-              <p>A very hot planet with thick clouds and a rocky surface.</p>
-            </div>
-          </article>
-
-          <article class="planet-card">
-            <img src="images/earth.jpg" alt="Earth from space showing blue oceans, clouds, and land masses" />
-            <div class="planet-card-body">
-              <h4>Earth</h4>
-              <p>The only known planet that supports life.</p>
-            </div>
-          </article>
-
-          <article class="planet-card">
-            <img src="images/mars.jpg" alt="Mars with its red dusty appearance and dark surface features" />
-            <div class="planet-card-body">
-              <h4>Mars</h4>
-              <p>The Red Planet, known for its rocky ground and giant volcanoes.</p>
-              <a href="mars.html" class="btn">Learn More About Mars</a>
-            </div>
-          </article>
-
-          <article class="planet-card">
-            <img src="images/jupiter.jpg" alt="Jupiter with colourful cloud bands and the Great Red Spot" />
-            <div class="planet-card-body">
-              <h4>Jupiter</h4>
-              <p>The largest planet in the solar system with a famous Great Red Spot.</p>
-            </div>
-          </article>
-
-          <article class="planet-card">
-            <img src="images/saturn.jpg" alt="Saturn with its large and stunning ring system" />
-            <div class="planet-card-body">
-              <h4>Saturn</h4>
-              <p>A gas giant famous for its beautiful rings.</p>
-            </div>
-          </article>
-
-          <article class="planet-card">
-            <img src="images/uranus.jpg" alt="Uranus shown as a pale blue-green sphere" />
-            <div class="planet-card-body">
-              <h4>Uranus</h4>
-              <p>An icy giant that rotates on its side.</p>
-            </div>
-          </article>
-
-          <article class="planet-card">
-            <img src="images/neptune.jpg" alt="Neptune in deep blue-purple colour with a stormy atmosphere" />
-            <div class="planet-card-body">
-              <h4>Neptune</h4>
-              <p>A cold and windy planet far away from the Sun.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="planet-comparison">
-      <div class="container">
-        <h3>Planet Comparison</h3>
-        <div class="table-wrapper">
-          <table>
-            <caption class="visually-hidden">Basic comparison of selected planets in our solar system</caption>
-            <thead>
-              <tr>
-                <th scope="col">Planet</th>
-                <th scope="col">Type</th>
-                <th scope="col">Position from Sun</th>
-                <th scope="col">Known For</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Mercury</th>
-                <td>Rocky</td><td>1st</td><td>Smallest planet</td>
-              </tr>
-              <tr>
-                <th scope="row">Earth</th>
-                <td>Rocky</td><td>3rd</td><td>Supports life</td>
-              </tr>
-              <tr>
-                <th scope="row">Mars</th>
-                <td>Rocky</td><td>4th</td><td>Red surface</td>
-              </tr>
-              <tr>
-                <th scope="row">Jupiter</th>
-                <td>Gas giant</td><td>5th</td><td>Largest planet</td>
-              </tr>
-              <tr>
-                <th scope="row">Saturn</th>
-                <td>Gas giant</td><td>6th</td><td>Ring system</td>
-              </tr>
-              <tr>
-                <th scope="row">Neptune</th>
-                <td>Ice giant</td><td>8th</td><td>Strong winds</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section class="interactive">
-      <div class="container">
-        <h3>Planet of the Moment</h3>
-        <p>Press the button to see a featured planet from our solar system.</p>
-        <p id="planet-highlight-text">Press the button to discover a featured planet.</p>
-        <button type="button" onclick="showPlanetHighlight()" aria-label="Show a featured planet">
-          Show Featured Planet
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
-      </div>
-    </section>
 
-    <section class="explore-more">
-      <div class="container">
-        <h3>Continue Your Journey</h3>
-        <p>
-          Return home for the Milky Way overview, or visit the Mars
-          page to explore one planet in detail.
-        </p>
-        <div class="button-group">
-          <a href="index.html" class="btn">Back to Home</a>
-          <a href="mars.html" class="btn btn-secondary">Visit Mars Page</a>
+        <nav aria-label="Main navigation">
+          <ul id="main-menu">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="planets.html">Planets</a></li>
+            <li><a href="mars.html">Mars</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-inner">
+            <p class="eyebrow">Solar System Guide</p>
+            <h2>Explore the Planets</h2>
+            <p>
+              Our solar system contains eight amazing planets. Each is unique in
+              size, temperature, appearance, and distance from the Sun.
+            </p>
+          </div>
         </div>
+      </section>
+
+      <section class="planets-overview">
+        <div class="container">
+          <div class="section-header">
+            <h3 class="section-title">All Eight Planets</h3>
+            <span class="section-count">8 planets</span>
+          </div>
+          <p>
+            From rocky inner planets to giant gas worlds — select a card to
+            learn more.
+          </p>
+
+          <div class="planet-grid">
+            <article class="planet-card">
+              <img
+                src="images/mercury.jpg"
+                alt="Mercury, the smallest planet, showing its cratered grey surface"
+              />
+              <div class="planet-card-body">
+                <h4>Mercury</h4>
+                <p>The smallest planet and the closest to the Sun.</p>
+              </div>
+            </article>
+
+            <article class="planet-card">
+              <img
+                src="images/venus.jpg"
+                alt="Venus with its glowing orange rocky surface"
+              />
+              <div class="planet-card-body">
+                <h4>Venus</h4>
+                <p>A very hot planet with thick clouds and a rocky surface.</p>
+              </div>
+            </article>
+
+            <article class="planet-card">
+              <img
+                src="images/earth.jpg"
+                alt="Earth from space showing blue oceans, clouds, and land masses"
+              />
+              <div class="planet-card-body">
+                <h4>Earth</h4>
+                <p>The only known planet that supports life.</p>
+              </div>
+            </article>
+
+            <article class="planet-card">
+              <img
+                src="images/mars.jpg"
+                alt="Mars with its red dusty appearance and dark surface features"
+              />
+              <div class="planet-card-body">
+                <h4>Mars</h4>
+                <p>
+                  The Red Planet, known for its rocky ground and giant
+                  volcanoes.
+                </p>
+                <a href="mars.html" class="btn">Learn More About Mars</a>
+              </div>
+            </article>
+
+            <article class="planet-card">
+              <img
+                src="images/jupiter.jpg"
+                alt="Jupiter with colourful cloud bands and the Great Red Spot"
+              />
+              <div class="planet-card-body">
+                <h4>Jupiter</h4>
+                <p>
+                  The largest planet in the solar system with a famous Great Red
+                  Spot.
+                </p>
+              </div>
+            </article>
+
+            <article class="planet-card">
+              <img
+                src="images/saturn.jpg"
+                alt="Saturn with its large and stunning ring system"
+              />
+              <div class="planet-card-body">
+                <h4>Saturn</h4>
+                <p>A gas giant famous for its beautiful rings.</p>
+              </div>
+            </article>
+
+            <article class="planet-card">
+              <img
+                src="images/uranus.jpg"
+                alt="Uranus shown as a pale blue-green sphere"
+              />
+              <div class="planet-card-body">
+                <h4>Uranus</h4>
+                <p>An icy giant that rotates on its side.</p>
+              </div>
+            </article>
+
+            <article class="planet-card">
+              <img
+                src="images/neptune.jpg"
+                alt="Neptune in deep blue-purple colour with a stormy atmosphere"
+              />
+              <div class="planet-card-body">
+                <h4>Neptune</h4>
+                <p>A cold and windy planet far away from the Sun.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="planet-comparison">
+        <div class="container">
+          <h3>Planet Comparison</h3>
+          <div class="table-wrapper">
+            <table>
+              <caption class="visually-hidden">
+                Basic comparison of selected planets in our solar system
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Planet</th>
+                  <th scope="col">Type</th>
+                  <th scope="col">Position from Sun</th>
+                  <th scope="col">Known For</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Mercury</th>
+                  <td>Rocky</td>
+                  <td>1st</td>
+                  <td>Smallest planet</td>
+                </tr>
+                <tr>
+                  <th scope="row">Earth</th>
+                  <td>Rocky</td>
+                  <td>3rd</td>
+                  <td>Supports life</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mars</th>
+                  <td>Rocky</td>
+                  <td>4th</td>
+                  <td>Red surface</td>
+                </tr>
+                <tr>
+                  <th scope="row">Jupiter</th>
+                  <td>Gas giant</td>
+                  <td>5th</td>
+                  <td>Largest planet</td>
+                </tr>
+                <tr>
+                  <th scope="row">Saturn</th>
+                  <td>Gas giant</td>
+                  <td>6th</td>
+                  <td>Ring system</td>
+                </tr>
+                <tr>
+                  <th scope="row">Neptune</th>
+                  <td>Ice giant</td>
+                  <td>8th</td>
+                  <td>Strong winds</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="interactive">
+        <div class="container">
+          <h3>Planet of the Moment</h3>
+          <p>
+            Press the button to see a featured planet from our solar system.
+          </p>
+          <p id="planet-highlight-text">
+            Press the button to discover a featured planet.
+          </p>
+          <button
+            type="button"
+            onclick="showPlanetHighlight()"
+            aria-label="Show a featured planet"
+          >
+            Show Featured Planet
+          </button>
+        </div>
+      </section>
+
+      <section class="explore-more">
+        <div class="container">
+          <h3>Continue Your Journey</h3>
+          <p>
+            Return home for the Milky Way overview, or visit the Mars page to
+            explore one planet in detail.
+          </p>
+          <div class="button-group">
+            <a href="index.html" class="btn">Back to Home</a>
+            <a href="mars.html" class="btn btn-secondary">Visit Mars Page</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 Big Planetarium | Educational Space Experience</p>
       </div>
-    </section>
+    </footer>
 
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>&copy; 2026 Big Planetarium | Educational Space Experience</p>
-    </div>
-  </footer>
-
-  <script src="js/script.js"></script>
-</body>
+    <script src="js/script.js"></script>
+  </body>
 </html>
